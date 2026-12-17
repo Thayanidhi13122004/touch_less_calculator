@@ -42,6 +42,13 @@ python main.py
 
 This project demonstrates how computer vision and hand gesture recognition can be used to interact with a calculator without touching a keyboard or mouse.
 
+## OutPut_Screenshot
+img_screenshot_1.png.png
+img_screenshot_2.png.png
+img_screenshot_3.png.png
+img_screenshot_4.png.png
+
+
 ## Developer
 
 Thayanidhi R.
